@@ -1,4 +1,4 @@
 export const DOWNLOAD_CONFIG = {
-    url: "https://www.dropbox.com/scl/fi/1nq3208lg9olpxog1bd2k/WebFisher.zip?rlkey=3uke9fxsw7m0kktj0jwu7ri82&st=vba2egpf&dl=1",
+    url: "https://www.dropbox.com/scl/fi/wub3rv0fsnorbm71tjir0/WebFisher.zip?rlkey=ybiu0uv7628wb6rib2n9g4d7z&st=qqk1939u&dl=1",
     filename: "Webfisher-Setup-1.2.5.exe"
 };
